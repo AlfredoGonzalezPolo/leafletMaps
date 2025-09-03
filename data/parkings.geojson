@@ -1,0 +1,75 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Parking Clara Campoamor"
+      },
+      "geometry": {
+        "coordinates": [-6.377975981566749, 39.47207189273712],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Parking Parque del Píncipe"
+      },
+      "geometry": {
+        "coordinates": [-6.380156033023297, 39.47502116726537],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Paking Público Obispo Galarza"
+      },
+      "geometry": {
+        "coordinates": [-6.373615878654988, 39.47548956994976],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Parking Público Don Manuel"
+      },
+      "geometry": {
+        "coordinates": [-6.3688512492402936, 39.482185635446115],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Aparcamiento Público Cementerio"
+      },
+      "geometry": {
+        "coordinates": [-6.371638151929972, 39.47762333586155],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Área de Autocaravanas Valhondo"
+      },
+      "geometry": {
+        "coordinates": [-6.3672601622806155, 39.48070997325641],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Parking CC Ruta de la Plata"
+      },
+      "geometry": {
+        "coordinates": [-6.391334229301549, 39.469092652544106],
+        "type": "Point"
+      }
+    }
+  ]
+}

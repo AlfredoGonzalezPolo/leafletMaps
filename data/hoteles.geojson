@@ -1,0 +1,126 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Alfonso IX"
+      },
+      "geometry": {
+        "coordinates": [-6.373630381420043, 39.474533307113575],
+        "type": "Point"
+      },
+      "id": 0
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Exe Ágora Cáceres"
+      },
+      "geometry": {
+        "coordinates": [-6.373903175569808, 39.474062872775704],
+        "type": "Point"
+      },
+      "id": 1
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "NH Palacio de Oquendo"
+      },
+      "geometry": {
+        "coordinates": [-6.372745880521592, 39.47345063826941],
+        "type": "Point"
+      },
+      "id": 2
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Gran Hotel Don Manuel"
+      },
+      "geometry": {
+        "coordinates": [-6.3716460187705195, 39.47717094187007],
+        "type": "Point"
+      },
+      "id": 3
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Hotel Soho Boutique Casa Don Fernando"
+      },
+      "geometry": {
+        "coordinates": [-6.371797255680519, 39.475255499458655],
+        "type": "Point"
+      },
+      "id": 4
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Hostal Hernán Cortés"
+      },
+      "geometry": {
+        "coordinates": [-6.377945124652541, 39.47365581310797],
+        "type": "Point"
+      },
+      "id": 5
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Hotel Alcántara"
+      },
+      "geometry": {
+        "coordinates": [-6.38004679045153, 39.472054940267554],
+        "type": "Point"
+      },
+      "id": 6
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Hotel Extremadura"
+      },
+      "geometry": {
+        "coordinates": [-6.384561825680208, 39.46943802058885],
+        "type": "Point"
+      },
+      "id": 7
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Hotel Barceló V Centenario"
+      },
+      "geometry": {
+        "coordinates": [-6.398425833188213, 39.473630880902334],
+        "type": "Point"
+      },
+      "id": 8
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "AHC"
+      },
+      "geometry": {
+        "coordinates": [-6.3551513417278045, 39.47972545750574],
+        "type": "Point"
+      },
+      "id": 9
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nombre": "Hotel Hospes Palacio de Arenales"
+      },
+      "geometry": {
+        "coordinates": [-6.432530750966379, 39.46201638504621],
+        "type": "Point"
+      },
+      "id": 10
+    }
+  ]
+}
